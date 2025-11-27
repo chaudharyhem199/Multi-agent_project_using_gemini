@@ -86,13 +86,3 @@ This will generate starter code under `sample-agent/`.
 For advanced workflows, see the relevant notebook sections on web UI integration.
 
 ---
-
-## Version control / GitHub
-
-Standard git workflow, e.g.:
-```bash
-git add .
-git commit -m "Update project: correct uv, ADK, and notebook instructions"
-git push -u origin master  # or main
-```
----
